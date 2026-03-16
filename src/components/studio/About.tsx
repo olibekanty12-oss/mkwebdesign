@@ -56,7 +56,7 @@ export const About: React.FC = () => {
               </div>
               <div className="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-orange-500/50 hidden md:block rounded-tl-3xl"></div>
               <div className="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-orange-500/50 hidden md:block rounded-br-3xl"></div>
-              <div className="mt-8 relative bg-white dark:bg-slate-900/80 backdrop-blur-md border border-orange-500/20 rounded-2xl p-6 shadow-xl shadow-orange-500/5 overflow-hidden group/vision hover:border-orange-500/40 transition-colors">
+              <div className="mt-5 relative bg-white dark:bg-slate-900/80 backdrop-blur-md border border-orange-500/20 rounded-2xl p-4 shadow-xl shadow-orange-500/5 overflow-hidden group/vision hover:border-orange-500/40 transition-colors">
                 <div className="absolute top-0 left-0 w-1 h-full bg-orange-500 group-hover/vision:w-1.5 transition-all"></div>
                 <h3 className="font-heading font-bold text-lg text-slate-900 dark:text-white mb-3 uppercase flex items-center gap-2">
                   <Zap size={18} className="text-orange-500" />{t.about.visionBadge}
