@@ -52,7 +52,7 @@ export const Contact: React.FC = () => {
                 { icon: <Globe />, title: "HOURS", content: t.contact.info.hours, href: "#" }
               ].map((item, idx) => (
                 <Reveal delay={0.1 + (idx * 0.1)} key={idx}>
-                  <a href={item.href} target={item.href.startsWith('http') ? "_blank" : "_self"} rel="noreferrer" className="flex items-center gap-6 group cursor-pointer p-5 rounded-2xl hover:bg-white/50 dark:hover:bg-white/5 transition-colors border border-transparent hover:border-slate-200 dark:hover:border-white/5 shadow-sm hover:shadow-lg">
+                  <a href={item.href} target={item.href.startsWith('http') ? "_blank" : "_self"} rel="noreferrer" className="flex items-center gap-4 group cursor-pointer p-3 rounded-2xl hover:bg-white/50 dark:hover:bg-white/5 transition-colors border border-transparent hover:border-slate-200 dark:hover:border-white/5 shadow-sm hover:shadow-lg">
                     <div className="text-slate-400 dark:text-slate-500 group-hover:text-orange-500 transition-colors p-4 bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-100 dark:border-white/5">
                       {React.cloneElement(item.icon as React.ReactElement, { size: 24 })}
                     </div>
