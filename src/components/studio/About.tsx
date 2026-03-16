@@ -79,8 +79,8 @@ export const About: React.FC = () => {
               <h2 className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-4 text-slate-900 dark:text-white leading-tight break-words">
                 <DecryptedText text={t.about.title} className="text-slate-900 dark:text-white" />
               </h2>
-              <p className="text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed mb-6 font-light">{t.about.desc1}</p>
-              <p className="text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed">{t.about.desc2}</p>
+              <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed mb-3 font-light">{t.about.desc1}</p>
+              <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed">{t.about.desc2}</p>
             </Reveal>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               {features.map((item, idx) => (
