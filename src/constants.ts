@@ -31,8 +31,8 @@ export const getServicesData = (lang: Language): ServiceCategory[] => {
           },
           {
             title: 'PACK STARTER',
-            price: '250 000 FCFA',
-            features: ['Site Vitrine & Catalogue Produits', 'Design Responsive Mobile', 'Paiements: Wave, Orange Money, MTN', 'Localisation Google Maps intégrée'],
+            price: 'Sur Devis',
+            features: ['Site Vitrine & Catalogue Produits', 'Design Responsive Mobile', 'Paiements: Visa, Stripe, Wave, Orange Money, MTN', 'Localisation Google Maps intégrée'],
             audioUrl: 'https://puliueseswapftgvqtpy.supabase.co/storage/v1/object/public/community-images/Pack_Starter.mp3',
             salesScript: "Pour bien démarrer votre business digital, le Pack Starter est incontournable. Nous concevons un site vitrine attractif avec un catalogue complet de vos produits. Vos clients pourront payer facilement via Wave, Orange Money ou MTN. Et grâce à la localisation Google Maps intégrée, ils vous trouveront en un clin d'œil. Tout est pensé pour convertir vos visiteurs en clients."
           },
