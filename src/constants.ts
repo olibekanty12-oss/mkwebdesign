@@ -24,7 +24,7 @@ export const getServicesData = (lang: Language): ServiceCategory[] => {
         packages: [
           {
             title: 'PACK ÉTUDIANT',
-            price: '50 000 FCFA',
+            price: 'Sur Devis',
             features: ['Site Vitrine Monopage', 'Design Responsive Mobile', 'Lien WhatsApp Direct', 'Hébergement Offert (1 an)'],
             audioUrl: 'https://puliueseswapftgvqtpy.supabase.co/storage/v1/object/public/community-images/Pack_Etudiant.mp3',
             salesScript: "Spécialement conçu pour les jeunes entrepreneurs et étudiants, le Pack Étudiant est votre tremplin digital. Pour seulement 50 000 francs, obtenez un site vitrine professionnel et moderne, parfaitement optimisé pour mobile. Vos clients vous contacteront directement via WhatsApp intégré, et cerise sur le gâteau : l'hébergement est offert pendant un an pour lancer votre projet sans contraintes."
