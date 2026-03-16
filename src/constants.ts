@@ -47,7 +47,7 @@ export const getServicesData = (lang: Language): ServiceCategory[] => {
           {
             title: 'PACK ELITE IA',
             price: 'Sur Devis',
-            features: ["IA Recommandeur d'articles", 'Voix Présentatrice IA', 'Paiements: Wave, Orange Money, MTN', 'Localisation Google Maps intégrée'],
+            features: ["IA Recommandeur d'articles", 'Voix Présentatrice IA', 'Paiements: Visa, Stripe, Wave, Orange Money, MTN', 'Localisation Google Maps intégrée'],
             audioUrl: 'https://puliueseswapftgvqtpy.supabase.co/storage/v1/object/public/community-images/Pack_Elite_IA.mp3',
             salesScript: "Entrez dans le futur avec le Pack Elite IA. Une Intelligence Artificielle analyse le comportement de vos clients pour leur recommander les produits parfaits. Une Voix Présentatrice virtuelle accueille vos visiteurs pour une expérience immersive sans précédent. Ajoutez les paiements mobiles et la géolocalisation, et vous obtenez la vitrine digitale la plus avancée du marché. Réservé aux visionnaires qui veulent dominer avec l'expertise business."
           }
