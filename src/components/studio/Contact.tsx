@@ -75,7 +75,7 @@ export const Contact: React.FC = () => {
                     <div className="flex gap-2"><div className="w-3 h-3 rounded-full bg-red-400/80"></div><div className="w-3 h-3 rounded-full bg-orange-400/80"></div><div className="w-3 h-3 rounded-full bg-green-400/80"></div></div>
                     <div className="flex items-center gap-2 text-[10px] font-mono text-slate-400 uppercase tracking-wider"><Globe size={12} />Secure_Transmission_V2</div>
                   </div>
-                  <div className="pt-6 sm:pt-10 pb-6 sm:pb-8 px-4 sm:px-8 md:px-10 relative">
+                  <div className="pt-4 sm:pt-6 pb-4 sm:pb-6 px-4 sm:px-8 md:px-10 relative">
                     <div className="absolute inset-0 z-0 flex items-center justify-center text-slate-900 dark:text-white">
                       <MKLogoWatermark />
                     </div>
