@@ -41,8 +41,8 @@ export const Contact: React.FC = () => {
           <div className="space-y-6 md:space-y-8 flex flex-col justify-center order-2 lg:order-1">
             <Reveal>
               <div className="inline-block px-4 py-2 mb-4 rounded-xl border border-orange-500/30 bg-orange-500 text-white font-mono text-xs uppercase tracking-widest shadow-lg shadow-orange-500/20">{t.contact.badge}</div>
-              <h2 className="font-heading text-2xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-6 leading-tight">{t.contact.title}</h2>
-              <p className="text-slate-600 dark:text-slate-400 text-lg mb-8 max-w-md border-l-4 border-orange-500 pl-6 leading-relaxed rounded-l-sm">{t.contact.desc}</p>
+              <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white mb-4 leading-tight">{t.contact.title}</h2>
+              <p className="text-slate-600 dark:text-slate-400 text-base mb-5 max-w-md border-l-4 border-orange-500 pl-6 leading-relaxed rounded-l-sm">{t.contact.desc}</p>
             </Reveal>
             <div className="grid gap-6">
               {[
