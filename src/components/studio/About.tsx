@@ -42,7 +42,7 @@ export const About: React.FC = () => {
   ];
 
   return (
-    <section id="about" className="py-16 md:py-20 bg-slate-50 dark:bg-slate-950 relative overflow-hidden transition-colors duration-500 z-20">
+    <section id="about" className="py-10 md:py-14 bg-slate-50 dark:bg-slate-950 relative overflow-hidden transition-colors duration-500 z-20">
       <div className="absolute inset-0 bg-[linear-gradient(rgba(249,115,22,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(249,115,22,0.03)_1px,transparent_1px)] bg-[size:60px_60px] [mask-image:radial-gradient(ellipse_60%_60%_at_50%_50%,#000_70%,transparent_100%)]"></div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
