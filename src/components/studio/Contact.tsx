@@ -38,7 +38,7 @@ export const Contact: React.FC = () => {
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-violet-500/10 rounded-full blur-[100px] pointer-events-none"></div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-          <div className="space-y-10 md:space-y-12 flex flex-col justify-center order-2 lg:order-1">
+          <div className="space-y-6 md:space-y-8 flex flex-col justify-center order-2 lg:order-1">
             <Reveal>
               <div className="inline-block px-4 py-2 mb-4 rounded-xl border border-orange-500/30 bg-orange-500 text-white font-mono text-xs uppercase tracking-widest shadow-lg shadow-orange-500/20">{t.contact.badge}</div>
               <h2 className="font-heading text-2xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-6 leading-tight">{t.contact.title}</h2>
