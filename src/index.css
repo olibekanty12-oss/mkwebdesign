@@ -89,7 +89,7 @@
     }
   }
   html {
-    scroll-behavior: auto !important;
+    scroll-behavior: smooth;
     max-width: 100%;
     overflow-x: hidden;
   }

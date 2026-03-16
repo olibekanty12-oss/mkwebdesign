@@ -42,26 +42,26 @@ export const About: React.FC = () => {
   ];
 
   return (
-    <section id="about" className="py-16 md:py-20 bg-slate-50 dark:bg-slate-950 relative overflow-hidden transition-colors duration-500 z-20">
+    <section id="about" className="py-10 md:py-14 bg-slate-50 dark:bg-slate-950 relative overflow-hidden transition-colors duration-500 z-20">
       <div className="absolute inset-0 bg-[linear-gradient(rgba(249,115,22,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(249,115,22,0.03)_1px,transparent_1px)] bg-[size:60px_60px] [mask-image:radial-gradient(ellipse_60%_60%_at_50%_50%,#000_70%,transparent_100%)]"></div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
           <div className="relative order-2 lg:order-1 group perspective-1000">
             <Reveal width="100%">
               <div className="relative z-10 overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-100 dark:bg-slate-900/50 rounded-2xl shadow-2xl">
-                <img src="/images/about.jpg" alt="MK Design Experts" className="w-full h-[300px] sm:h-[400px] lg:h-[500px] object-cover opacity-90 grayscale hover:grayscale-0 transition-all duration-700 group-hover:scale-105" />
+                <img src="/images/about.jpg" alt="MK Design Experts" className="w-full h-[200px] sm:h-[250px] lg:h-[300px] object-cover opacity-90 grayscale hover:grayscale-0 transition-all duration-700 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent pointer-events-none"></div>
                 <div className="absolute bottom-6 left-6 font-mono text-white text-xs bg-orange-500/80 px-3 py-1 rounded backdrop-blur-md border border-orange-400/50">SYSTEM_CORE::ONLINE</div>
                 <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-500/10 to-transparent w-full h-[10%] animate-scanline pointer-events-none"></div>
               </div>
               <div className="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-orange-500/50 hidden md:block rounded-tl-3xl"></div>
               <div className="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-orange-500/50 hidden md:block rounded-br-3xl"></div>
-              <div className="mt-8 relative bg-white dark:bg-slate-900/80 backdrop-blur-md border border-orange-500/20 rounded-2xl p-6 shadow-xl shadow-orange-500/5 overflow-hidden group/vision hover:border-orange-500/40 transition-colors">
+              <div className="mt-5 relative bg-white dark:bg-slate-900/80 backdrop-blur-md border border-orange-500/20 rounded-2xl p-4 shadow-xl shadow-orange-500/5 overflow-hidden group/vision hover:border-orange-500/40 transition-colors">
                 <div className="absolute top-0 left-0 w-1 h-full bg-orange-500 group-hover/vision:w-1.5 transition-all"></div>
                 <h3 className="font-heading font-bold text-lg text-slate-900 dark:text-white mb-3 uppercase flex items-center gap-2">
                   <Zap size={18} className="text-orange-500" />{t.about.visionBadge}
                 </h3>
-                <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-6 font-light">{t.about.visionShort}</p>
+                <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-3 font-light">{t.about.visionShort}</p>
                 <div className="flex items-center gap-3">
                   <button onClick={() => setIsModalOpen(true)} className="flex-1 flex items-center justify-center gap-2 py-3 bg-gradient-to-r from-orange-500 to-orange-600 text-white font-mono text-xs font-bold uppercase rounded-xl shadow-lg hover:shadow-orange-500/30 transition-all hover:scale-[1.02]">
                     <Info size={14} />{t.about.learnMore}
@@ -73,14 +73,14 @@ export const About: React.FC = () => {
               </div>
             </Reveal>
           </div>
-          <div className="order-1 lg:order-2 space-y-8 md:space-y-10">
+          <div className="order-1 lg:order-2 space-y-5 md:space-y-6">
             <Reveal width="100%">
               <div className="inline-block bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold font-mono text-xs px-4 py-2 rounded-full mb-4 shadow-lg">{t.about.badge}</div>
-              <h2 className="font-heading text-2xl sm:text-4xl md:text-5xl font-bold mb-6 text-slate-900 dark:text-white leading-tight">
+              <h2 className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-4 text-slate-900 dark:text-white leading-tight break-words">
                 <DecryptedText text={t.about.title} className="text-slate-900 dark:text-white" />
               </h2>
-              <p className="text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed mb-6 font-light">{t.about.desc1}</p>
-              <p className="text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed">{t.about.desc2}</p>
+              <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed mb-3 font-light">{t.about.desc1}</p>
+              <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed">{t.about.desc2}</p>
             </Reveal>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               {features.map((item, idx) => (

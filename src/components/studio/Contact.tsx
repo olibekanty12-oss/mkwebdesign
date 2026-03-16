@@ -33,16 +33,16 @@ export const Contact: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="py-16 md:py-20 relative overflow-hidden z-10 bg-slate-50 dark:bg-slate-950 transition-colors duration-500">
+    <section id="contact" className="py-10 md:py-14 relative overflow-hidden z-10 bg-slate-50 dark:bg-slate-950 transition-colors duration-500">
       <div className="absolute top-1/4 right-0 w-96 h-96 bg-orange-500/10 rounded-full blur-[100px] pointer-events-none"></div>
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-violet-500/10 rounded-full blur-[100px] pointer-events-none"></div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-          <div className="space-y-10 md:space-y-12 flex flex-col justify-center order-2 lg:order-1">
+          <div className="space-y-6 md:space-y-8 flex flex-col justify-center order-2 lg:order-1">
             <Reveal>
               <div className="inline-block px-4 py-2 mb-4 rounded-xl border border-orange-500/30 bg-orange-500 text-white font-mono text-xs uppercase tracking-widest shadow-lg shadow-orange-500/20">{t.contact.badge}</div>
-              <h2 className="font-heading text-2xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-6 leading-tight">{t.contact.title}</h2>
-              <p className="text-slate-600 dark:text-slate-400 text-lg mb-8 max-w-md border-l-4 border-orange-500 pl-6 leading-relaxed rounded-l-sm">{t.contact.desc}</p>
+              <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white mb-4 leading-tight">{t.contact.title}</h2>
+              <p className="text-slate-600 dark:text-slate-400 text-base mb-5 max-w-md border-l-4 border-orange-500 pl-6 leading-relaxed rounded-l-sm">{t.contact.desc}</p>
             </Reveal>
             <div className="grid gap-6">
               {[
@@ -52,7 +52,7 @@ export const Contact: React.FC = () => {
                 { icon: <Globe />, title: "HOURS", content: t.contact.info.hours, href: "#" }
               ].map((item, idx) => (
                 <Reveal delay={0.1 + (idx * 0.1)} key={idx}>
-                  <a href={item.href} target={item.href.startsWith('http') ? "_blank" : "_self"} rel="noreferrer" className="flex items-center gap-6 group cursor-pointer p-5 rounded-2xl hover:bg-white/50 dark:hover:bg-white/5 transition-colors border border-transparent hover:border-slate-200 dark:hover:border-white/5 shadow-sm hover:shadow-lg">
+                  <a href={item.href} target={item.href.startsWith('http') ? "_blank" : "_self"} rel="noreferrer" className="flex items-center gap-4 group cursor-pointer p-3 rounded-2xl hover:bg-white/50 dark:hover:bg-white/5 transition-colors border border-transparent hover:border-slate-200 dark:hover:border-white/5 shadow-sm hover:shadow-lg">
                     <div className="text-slate-400 dark:text-slate-500 group-hover:text-orange-500 transition-colors p-4 bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-100 dark:border-white/5">
                       {React.cloneElement(item.icon as React.ReactElement, { size: 24 })}
                     </div>
@@ -75,7 +75,7 @@ export const Contact: React.FC = () => {
                     <div className="flex gap-2"><div className="w-3 h-3 rounded-full bg-red-400/80"></div><div className="w-3 h-3 rounded-full bg-orange-400/80"></div><div className="w-3 h-3 rounded-full bg-green-400/80"></div></div>
                     <div className="flex items-center gap-2 text-[10px] font-mono text-slate-400 uppercase tracking-wider"><Globe size={12} />Secure_Transmission_V2</div>
                   </div>
-                  <div className="pt-6 sm:pt-10 pb-6 sm:pb-8 px-4 sm:px-8 md:px-10 relative">
+                  <div className="pt-4 sm:pt-6 pb-4 sm:pb-6 px-4 sm:px-8 md:px-10 relative">
                     <div className="absolute inset-0 z-0 flex items-center justify-center text-slate-900 dark:text-white">
                       <MKLogoWatermark />
                     </div>
@@ -96,10 +96,10 @@ export const Contact: React.FC = () => {
                         <div className="absolute right-6 top-6 pointer-events-none text-slate-400"><ArrowRight size={14} className="rotate-90" /></div>
                       </div>
                       <div className="relative group pt-2">
-                        <textarea rows={4} required className="peer w-full bg-slate-100 dark:bg-slate-900/60 border border-slate-200 dark:border-white/10 px-6 py-5 text-slate-900 dark:text-white focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500/50 transition-all placeholder-transparent resize-none font-light rounded-xl" placeholder="Message" value={formData.message} onChange={(e) => setFormData({...formData, message: e.target.value})}></textarea>
+                        <textarea rows={3} required className="peer w-full bg-slate-100 dark:bg-slate-900/60 border border-slate-200 dark:border-white/10 px-6 py-5 text-slate-900 dark:text-white focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500/50 transition-all placeholder-transparent resize-none font-light rounded-xl" placeholder="Message" value={formData.message} onChange={(e) => setFormData({...formData, message: e.target.value})}></textarea>
                         <label className="absolute left-6 top-5 text-xs text-slate-500 transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:text-slate-400 peer-placeholder-shown:top-7 peer-focus:top-3.5 peer-focus:text-[10px] peer-focus:text-orange-500 font-mono pointer-events-none uppercase tracking-wide">{t.contact.form.message}</label>
                       </div>
-                      <button type="submit" className="w-full group bg-slate-900 dark:bg-white text-white dark:text-black font-bold font-mono text-sm py-5 mt-4 flex items-center justify-center gap-3 hover:bg-orange-500 dark:hover:bg-orange-400 hover:text-white transition-all relative overflow-hidden rounded-xl shadow-lg shadow-orange-500/10">
+                      <button type="submit" className="w-full group bg-slate-900 dark:bg-white text-white dark:text-black font-bold font-mono text-sm py-4 mt-2 flex items-center justify-center gap-3 hover:bg-orange-500 dark:hover:bg-orange-400 hover:text-white transition-all relative overflow-hidden rounded-xl shadow-lg shadow-orange-500/10">
                         <span className="relative z-10">{t.contact.form.send}</span>
                         <Send className="relative z-10 w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                         <div className="absolute inset-0 bg-orange-500 dark:bg-orange-400 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out"></div>
