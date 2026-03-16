@@ -76,7 +76,7 @@ export const About: React.FC = () => {
           <div className="order-1 lg:order-2 space-y-5 md:space-y-6">
             <Reveal width="100%">
               <div className="inline-block bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold font-mono text-xs px-4 py-2 rounded-full mb-4 shadow-lg">{t.about.badge}</div>
-              <h2 className="font-heading text-2xl sm:text-4xl md:text-5xl font-bold mb-6 text-slate-900 dark:text-white leading-tight">
+              <h2 className="font-heading text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-4 text-slate-900 dark:text-white leading-tight break-words">
                 <DecryptedText text={t.about.title} className="text-slate-900 dark:text-white" />
               </h2>
               <p className="text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed mb-6 font-light">{t.about.desc1}</p>
