@@ -49,7 +49,7 @@ export const About: React.FC = () => {
           <div className="relative order-2 lg:order-1 group perspective-1000">
             <Reveal width="100%">
               <div className="relative z-10 overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-100 dark:bg-slate-900/50 rounded-2xl shadow-2xl">
-                <img src="/images/about.jpg" alt="MK Design Experts" className="w-full h-[300px] sm:h-[400px] lg:h-[500px] object-cover opacity-90 grayscale hover:grayscale-0 transition-all duration-700 group-hover:scale-105" />
+                <img src="/images/about.jpg" alt="MK Design Experts" className="w-full h-[200px] sm:h-[250px] lg:h-[300px] object-cover opacity-90 grayscale hover:grayscale-0 transition-all duration-700 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent pointer-events-none"></div>
                 <div className="absolute bottom-6 left-6 font-mono text-white text-xs bg-orange-500/80 px-3 py-1 rounded backdrop-blur-md border border-orange-400/50">SYSTEM_CORE::ONLINE</div>
                 <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-500/10 to-transparent w-full h-[10%] animate-scanline pointer-events-none"></div>
