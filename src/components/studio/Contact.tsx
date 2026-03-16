@@ -33,7 +33,7 @@ export const Contact: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="py-16 md:py-20 relative overflow-hidden z-10 bg-slate-50 dark:bg-slate-950 transition-colors duration-500">
+    <section id="contact" className="py-10 md:py-14 relative overflow-hidden z-10 bg-slate-50 dark:bg-slate-950 transition-colors duration-500">
       <div className="absolute top-1/4 right-0 w-96 h-96 bg-orange-500/10 rounded-full blur-[100px] pointer-events-none"></div>
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-violet-500/10 rounded-full blur-[100px] pointer-events-none"></div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
