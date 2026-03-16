@@ -61,7 +61,7 @@ export const About: React.FC = () => {
                 <h3 className="font-heading font-bold text-lg text-slate-900 dark:text-white mb-3 uppercase flex items-center gap-2">
                   <Zap size={18} className="text-orange-500" />{t.about.visionBadge}
                 </h3>
-                <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-6 font-light">{t.about.visionShort}</p>
+                <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-3 font-light">{t.about.visionShort}</p>
                 <div className="flex items-center gap-3">
                   <button onClick={() => setIsModalOpen(true)} className="flex-1 flex items-center justify-center gap-2 py-3 bg-gradient-to-r from-orange-500 to-orange-600 text-white font-mono text-xs font-bold uppercase rounded-xl shadow-lg hover:shadow-orange-500/30 transition-all hover:scale-[1.02]">
                     <Info size={14} />{t.about.learnMore}
