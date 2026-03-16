@@ -38,8 +38,8 @@ export const getServicesData = (lang: Language): ServiceCategory[] => {
           },
           {
             title: 'PACK BUSINESS',
-            price: '450 000 FCFA',
-            features: ['Référencement Google (SEO)', 'Paiements: Wave, Orange Money, MTN', 'Localisation Google Maps intégrée', 'Recherche Avancée Produits', 'Gestion Stocks & Commandes'],
+            price: 'Sur Devis',
+            features: ['Référencement Google (SEO)', 'Paiements: Visa, Stripe, Wave, Orange Money, MTN', 'Localisation Google Maps intégrée', 'Recherche Avancée Produits', 'Gestion Stocks & Commandes'],
             isPopular: true,
             audioUrl: 'https://puliueseswapftgvqtpy.supabase.co/storage/v1/object/public/community-images/Business.mp3',
             salesScript: "Boostez votre chiffre d'affaires avec le Pack Business. Nous optimisons votre référencement Google pour que vous soyez numéro un. Intégrez tous les moyens de paiement locaux pour faciliter les achats. Vos clients trouveront vos produits grâce à la recherche avancée, et vous gérerez vos stocks et commandes en temps réel. C'est la solution complète pour dominer votre marché."
