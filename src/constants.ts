@@ -91,7 +91,7 @@ export const getServicesData = (lang: Language): ServiceCategory[] => {
         packages: [
           {
             title: 'IDENTITÉ VISUELLE',
-            price: 'À partir de 100 000 FCFA',
+            price: 'Sur Devis',
             features: ['Logo & Charte', 'Palette Couleurs', 'Typographies', 'Carte de visite'],
             audioUrl: 'https://puliueseswapftgvqtpy.supabase.co/storage/v1/object/public/community-images/Identite_Visuelle.mp3',
             salesScript: "Affirmez votre présence avec une Identité Visuelle forte. Nous créons un logo unique et une charte graphique complète pour votre marque. Une palette de couleurs distinctive, des typographies soigneusement choisies, et des cartes de visite élégantes qui laissent une trace mémorable. Votre marque mérite d'être reconnue au premier regard."
