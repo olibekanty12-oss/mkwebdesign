@@ -583,6 +583,20 @@ export const Examples: React.FC = () => {
             ))}
           </div>
         </div>
+        <div className="flex justify-center gap-2 mt-4">
+          {examplesData.map((_, idx) => (
+            <button
+              key={idx}
+              onClick={() => { setCurrentIndex(idx + examplesData.length); scrollToIndex(idx + examplesData.length); }}
+              className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                (currentIndex % examplesData.length) === idx
+                  ? 'bg-slate-900 dark:bg-white scale-125'
+                  : 'bg-slate-300 dark:bg-slate-600 hover:bg-slate-400'
+              }`}
+              aria-label={`Go to slide ${idx + 1}`}
+            />
+          ))}
+        </div>
       </div>
       {selectedItem && <DetailModal item={selectedItem} onClose={() => setSelectedItem(null)} keyAdvantagesLabel={t.examples.keyAdvantages} interestedLabel={t.examples.interested} />}
     </section>

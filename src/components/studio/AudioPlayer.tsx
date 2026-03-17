@@ -14,9 +14,15 @@ export const AudioPlayer: React.FC<AudioPlayerProps> = ({ audioUrl, className = 
     const audio = audioRef.current;
     if (!audio) return;
     const handleEnded = () => setIsPlaying(false);
+    const handlePause = () => setIsPlaying(false);
+    const handlePlay = () => setIsPlaying(true);
     audio.addEventListener('ended', handleEnded);
+    audio.addEventListener('pause', handlePause);
+    audio.addEventListener('play', handlePlay);
     return () => {
       audio.removeEventListener('ended', handleEnded);
+      audio.removeEventListener('pause', handlePause);
+      audio.removeEventListener('play', handlePlay);
       audio.pause();
     };
   }, []);
@@ -32,7 +38,6 @@ export const AudioPlayer: React.FC<AudioPlayerProps> = ({ audioUrl, className = 
       allAudios.forEach(a => { if (a !== audioRef.current) a.pause(); });
       audioRef.current.play();
     }
-    setIsPlaying(!isPlaying);
   };
 
   return (

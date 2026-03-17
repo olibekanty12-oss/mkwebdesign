@@ -22,7 +22,12 @@ const LanguageContext = createContext<LanguageContextType>({ language: 'FR', set
 export const useLanguage = () => useContext(LanguageContext);
 
 function StudioApp() {
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(() => {
+    if (typeof window !== 'undefined') {
+      return window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    return false;
+  });
   const [showSplash, setShowSplash] = useState(true);
   const [language, setLanguage] = useState<Language>('FR');
   const toggleTheme = () => setIsDark(!isDark);
