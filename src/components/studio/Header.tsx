@@ -142,24 +142,38 @@ export const Header: React.FC = () => {
           </a>
         </div>
 
-        <div className="md:hidden flex items-center gap-4 z-50">
+        <div className="md:hidden flex items-center gap-2 z-50">
           <button onClick={toggleTheme} className={`p-2 rounded-full transition-colors ${themeIconClass}`} aria-label="Toggle Theme">
-            {isDark ? <Sun size={22} /> : <Moon size={22} />}
+            {isDark ? <Sun size={20} /> : <Moon size={20} />}
           </button>
+          <div className="relative" ref={langRef}>
+            <button onClick={() => setIsLangOpen(!isLangOpen)} className={`flex items-center gap-1 px-2.5 py-1.5 rounded-full border transition-all duration-300 ${isScrolled || isMobileMenuOpen ? 'border-slate-700 dark:border-slate-300 text-white dark:text-slate-900' : 'border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white'}`}>
+              <Globe size={13} /><span className="text-[10px] font-bold font-mono">{language}</span>
+              <ChevronDown size={10} className={`transition-transform duration-300 ${isLangOpen ? 'rotate-180' : ''}`} />
+            </button>
+            <div className={`absolute top-full right-0 mt-2 py-2 w-28 bg-white dark:bg-slate-900 rounded-xl shadow-2xl border border-slate-200 dark:border-slate-800 transition-all duration-300 z-[60] ${isLangOpen ? 'opacity-100 translate-y-0 visible' : 'opacity-0 -translate-y-2 invisible'}`}>
+              {(['FR', 'EN', 'ES'] as Language[]).map((lang) => (
+                <button key={lang} onClick={() => handleLanguageChange(lang)} className={`w-full px-4 py-2 text-left text-xs font-bold font-mono transition-colors flex items-center justify-between ${language === lang ? 'text-orange-500 bg-orange-50/50 dark:bg-orange-500/10' : 'text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-orange-500'}`}>
+                  {lang === 'FR' ? 'Français' : lang === 'EN' ? 'English' : 'Español'}
+                  {language === lang && <div className="w-1.5 h-1.5 rounded-full bg-orange-500"></div>}
+                </button>
+              ))}
+            </div>
+          </div>
           <button className={`relative p-2 ${textColorClass}`} onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} aria-label="Toggle Menu">
-            {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+            {isMobileMenuOpen ? <X size={26} /> : <Menu size={26} />}
           </button>
         </div>
       </div>
 
       <div className={`md:hidden fixed inset-0 z-40 bg-slate-900/60 backdrop-blur-sm transition-opacity duration-300 ${isMobileMenuOpen ? 'opacity-100' : 'opacity-0 pointer-events-none'}`} onClick={() => setIsMobileMenuOpen(false)}></div>
-      <div className={`md:hidden fixed top-0 right-0 bottom-0 w-[80%] z-50 flex flex-col items-center justify-center space-y-8 overflow-y-auto transition-transform duration-500 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'} bg-slate-900 dark:bg-white shadow-2xl`}>
-        <button onClick={() => setIsMobileMenuOpen(false)} className={`absolute top-6 right-6 p-2 ${textColorClass}`}><X size={32} /></button>
+      <div className={`md:hidden fixed top-0 right-0 bottom-0 w-[75%] max-w-[320px] z-50 flex flex-col items-center justify-center gap-6 overflow-y-auto transition-transform duration-500 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'} bg-slate-900 dark:bg-white shadow-2xl`}>
+        <button onClick={() => setIsMobileMenuOpen(false)} className={`absolute top-6 right-6 p-2 ${textColorClass}`}><X size={28} /></button>
         {NAV_LINKS.map((link) => (
-          <a key={link.name} href={link.href} className="text-3xl font-heading font-bold transition-all cursor-pointer text-white dark:text-slate-900 hover:text-orange-500" onClick={(e) => smoothScrollTo(e, link)}>{link.name}</a>
+          <a key={link.name} href={link.href} className="text-2xl font-heading font-bold transition-all cursor-pointer text-white dark:text-slate-900 hover:text-orange-500" onClick={(e) => smoothScrollTo(e, link)}>{link.name}</a>
         ))}
-        <div className="w-24 h-[1px] bg-slate-200 dark:bg-slate-800 my-4"></div>
-        <a href="#contact" className="px-8 py-4 bg-orange-500 text-white font-bold font-mono text-base rounded-xl shadow-xl shadow-orange-500/20" onClick={(e) => smoothScrollTo(e, NAV_LINKS[NAV_LINKS.length - 1])}>{t.nav.startProject}</a>
+        <div className="w-20 h-[1px] bg-slate-700 dark:bg-slate-300 my-2"></div>
+        <a href="#contact" className="px-6 py-3 bg-orange-500 text-white font-bold font-mono text-sm rounded-xl shadow-xl shadow-orange-500/20" onClick={(e) => smoothScrollTo(e, NAV_LINKS[NAV_LINKS.length - 1])}>{t.nav.startProject}</a>
       </div>
     </header>
   );
