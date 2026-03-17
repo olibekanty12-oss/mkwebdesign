@@ -570,7 +570,7 @@ export const Examples: React.FC = () => {
         </div>
       </div>
       <div className="relative">
-        <div className="absolute inset-y-0 left-1/2 -translate-x-1/2 w-[244px] sm:w-[284px] md:w-[344px] z-20 pointer-events-none rounded-2xl border-[5px] border-orange-500 shadow-[0_0_30px_rgba(249,115,22,0.3)] top-2 bottom-8"></div>
+        <div className="absolute left-1/2 -translate-x-1/2 z-20 pointer-events-none rounded-2xl border-[5px] border-orange-500 shadow-[0_0_30px_rgba(249,115,22,0.3)] w-[252px] sm:w-[294px] md:w-[357px] top-[8px] bottom-[32px]"></div>
         <div
           ref={scrollRef}
           onMouseEnter={() => setIsPaused(true)}
@@ -582,6 +582,20 @@ export const Examples: React.FC = () => {
               <ExampleCard key={index} item={item} isCentered={index === currentIndex} onClick={() => setSelectedItem(item)} viewDetailsLabel={t.examples.viewDetails} />
             ))}
           </div>
+        </div>
+        <div className="flex justify-center gap-2 mt-4">
+          {examplesData.map((_, idx) => (
+            <button
+              key={idx}
+              onClick={() => { setCurrentIndex(idx + examplesData.length); scrollToIndex(idx + examplesData.length); }}
+              className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                (currentIndex % examplesData.length) === idx
+                  ? 'bg-slate-900 dark:bg-white scale-125'
+                  : 'bg-slate-300 dark:bg-slate-600 hover:bg-slate-400'
+              }`}
+              aria-label={`Go to slide ${idx + 1}`}
+            />
+          ))}
         </div>
       </div>
       {selectedItem && <DetailModal item={selectedItem} onClose={() => setSelectedItem(null)} keyAdvantagesLabel={t.examples.keyAdvantages} interestedLabel={t.examples.interested} />}

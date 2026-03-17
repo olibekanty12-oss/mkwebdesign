@@ -46,7 +46,7 @@ export const Contact: React.FC = () => {
             </Reveal>
             <div className="grid gap-6">
               {[
-                { icon: <Mail />, title: "EMAIL DIRECT", content: "mkdesign365x@gmail.com", href: "mailto:mkdesign365x@gmail.com" },
+                { icon: <Mail />, title: "EMAIL DIRECT", content: "mkdesign365x@gmail.com", href: `mailto:mkdesign365x@gmail.com?subject=${encodeURIComponent(language === 'FR' ? 'Demande de projet - MK Design' : language === 'EN' ? 'Project Request - MK Design' : 'Solicitud de proyecto - MK Design')}&body=${encodeURIComponent(language === 'FR' ? 'Bonjour MK Design,\n\nJe suis intéressé(e) par vos services et j\'aimerais discuter d\'un projet.\n\nType de projet :\nBudget estimé :\nDélai souhaité :\n\nMerci de me recontacter.\n\nCordialement' : language === 'EN' ? 'Hello MK Design,\n\nI am interested in your services and would like to discuss a project.\n\nProject type:\nEstimated budget:\nDesired timeline:\n\nPlease get back to me.\n\nBest regards' : 'Hola MK Design,\n\nEstoy interesado/a en sus servicios y me gustaría hablar sobre un proyecto.\n\nTipo de proyecto:\nPresupuesto estimado:\nPlazo deseado:\n\nPor favor, contáctenme.\n\nSaludos cordiales')}` },
                 { icon: <Phone />, title: "WHATSAPP PRO", content: `+${COMPANY_PHONE}`, href: `https://wa.me/${COMPANY_PHONE}` },
                 { icon: <MapPin />, title: "STUDIO", content: t.contact.info.location, href: "#" },
                 { icon: <Globe />, title: "HOURS", content: t.contact.info.hours, href: "#" }
