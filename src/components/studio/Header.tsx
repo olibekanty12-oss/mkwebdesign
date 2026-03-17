@@ -142,12 +142,26 @@ export const Header: React.FC = () => {
           </a>
         </div>
 
-        <div className="md:hidden flex items-center gap-4 z-50">
+        <div className="md:hidden flex items-center gap-2 z-50">
           <button onClick={toggleTheme} className={`p-2 rounded-full transition-colors ${themeIconClass}`} aria-label="Toggle Theme">
-            {isDark ? <Sun size={22} /> : <Moon size={22} />}
+            {isDark ? <Sun size={20} /> : <Moon size={20} />}
           </button>
+          <div className="relative" ref={langRef}>
+            <button onClick={() => setIsLangOpen(!isLangOpen)} className={`flex items-center gap-1 px-2.5 py-1.5 rounded-full border transition-all duration-300 ${isScrolled || isMobileMenuOpen ? 'border-slate-700 dark:border-slate-300 text-white dark:text-slate-900' : 'border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white'}`}>
+              <Globe size={13} /><span className="text-[10px] font-bold font-mono">{language}</span>
+              <ChevronDown size={10} className={`transition-transform duration-300 ${isLangOpen ? 'rotate-180' : ''}`} />
+            </button>
+            <div className={`absolute top-full right-0 mt-2 py-2 w-28 bg-white dark:bg-slate-900 rounded-xl shadow-2xl border border-slate-200 dark:border-slate-800 transition-all duration-300 z-[60] ${isLangOpen ? 'opacity-100 translate-y-0 visible' : 'opacity-0 -translate-y-2 invisible'}`}>
+              {(['FR', 'EN', 'ES'] as Language[]).map((lang) => (
+                <button key={lang} onClick={() => handleLanguageChange(lang)} className={`w-full px-4 py-2 text-left text-xs font-bold font-mono transition-colors flex items-center justify-between ${language === lang ? 'text-orange-500 bg-orange-50/50 dark:bg-orange-500/10' : 'text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-orange-500'}`}>
+                  {lang === 'FR' ? 'Français' : lang === 'EN' ? 'English' : 'Español'}
+                  {language === lang && <div className="w-1.5 h-1.5 rounded-full bg-orange-500"></div>}
+                </button>
+              ))}
+            </div>
+          </div>
           <button className={`relative p-2 ${textColorClass}`} onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} aria-label="Toggle Menu">
-            {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+            {isMobileMenuOpen ? <X size={26} /> : <Menu size={26} />}
           </button>
         </div>
       </div>
