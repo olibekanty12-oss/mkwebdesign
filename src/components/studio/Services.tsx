@@ -125,6 +125,8 @@ const ServiceCard = ({ pkg, categoryTitle }: { pkg: ServicePackage; categoryTitl
         style={{
           backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0h10v10H0zm20 0h10v10H20zm20 0h10v10H40zM10 10h10v10H10zm20 0h10v10H30zM0 20h10v10H0zm20 0h10v10H20zm20 0h10v10H40zM10 30h10v10H10zm20 0h10v10H30zM0 40h10v10H0zm20 0h10v10H20zm20 0h10v10H40zM10 50h10v10H10zm20 0h10v10H30z' fill='%23f97316' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E")`,
         }}>
+        {/* Glow effect following cursor */}
+        <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none z-[1]" style={{ background: `radial-gradient(400px circle at ${glow.x}% ${glow.y}%, rgba(249,115,22,0.15), transparent 60%)` }}></div>
         <div className="absolute -right-20 -top-20 w-64 h-64 bg-orange-500/10 rounded-full blur-[60px] pointer-events-none"></div>
         <div className="absolute -left-20 -bottom-20 w-64 h-64 bg-violet-500/10 rounded-full blur-[60px] pointer-events-none"></div>
         <div className="absolute top-0 left-0 w-full h-[3px] bg-gradient-to-r from-transparent via-orange-500 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 z-20"></div>

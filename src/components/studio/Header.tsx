@@ -167,13 +167,16 @@ export const Header: React.FC = () => {
       </div>
 
       <div className={`md:hidden fixed inset-0 z-40 bg-slate-900/60 backdrop-blur-sm transition-opacity duration-300 ${isMobileMenuOpen ? 'opacity-100' : 'opacity-0 pointer-events-none'}`} onClick={() => setIsMobileMenuOpen(false)}></div>
-      <div className={`md:hidden fixed top-0 right-0 bottom-0 w-[75%] max-w-[320px] z-50 flex flex-col items-center justify-center gap-6 overflow-y-auto transition-transform duration-500 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'} bg-slate-900 dark:bg-white shadow-2xl`}>
+      <div className={`md:hidden fixed top-0 right-0 bottom-0 w-[75%] max-w-[320px] z-50 flex flex-col items-center justify-center gap-4 overflow-y-auto transition-transform duration-500 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'} bg-slate-900 dark:bg-white shadow-2xl`}>
         <button onClick={() => setIsMobileMenuOpen(false)} className={`absolute top-6 right-6 p-2 ${textColorClass}`}><X size={28} /></button>
-        {NAV_LINKS.map((link) => (
-          <a key={link.name} href={link.href} className="text-2xl font-heading font-bold transition-all cursor-pointer text-white dark:text-slate-900 hover:text-orange-500" onClick={(e) => smoothScrollTo(e, link)}>{link.name}</a>
-        ))}
-        <div className="w-20 h-[1px] bg-slate-700 dark:bg-slate-300 my-2"></div>
-        <a href="#contact" className="px-6 py-3 bg-orange-500 text-white font-bold font-mono text-sm rounded-xl shadow-xl shadow-orange-500/20" onClick={(e) => smoothScrollTo(e, NAV_LINKS[NAV_LINKS.length - 1])}>{t.nav.startProject}</a>
+        {NAV_LINKS.map((link) => {
+          const isActive = activeSection === link.href.substring(1);
+          return (
+            <a key={link.name} href={link.href} className={`text-base font-heading font-bold transition-all cursor-pointer ${isActive ? 'text-orange-500' : 'text-white dark:text-slate-900 hover:text-orange-500'}`} onClick={(e) => smoothScrollTo(e, link)}>{link.name}</a>
+          );
+        })}
+        <div className="w-16 h-[1px] bg-slate-700 dark:bg-slate-300 my-1"></div>
+        <a href="#contact" className="px-5 py-2.5 bg-orange-500 text-white font-bold font-mono text-xs rounded-xl shadow-xl shadow-orange-500/20" onClick={(e) => smoothScrollTo(e, NAV_LINKS[NAV_LINKS.length - 1])}>{t.nav.startProject}</a>
       </div>
     </header>
   );
