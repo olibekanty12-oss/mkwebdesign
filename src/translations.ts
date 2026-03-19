@@ -300,6 +300,8 @@ export const translations = {
       desc: 'Contacte con nuestros expertos para una consulta estratégica gratuita.',
       form: {
         name: 'Nombre Completo',
+        firstName: 'Nombre',
+        lastName: 'Apellido',
         email: 'Correo Profesional',
         project: 'Tipo de Proyecto',
         message: 'Su Mensaje',
