@@ -193,6 +193,8 @@ export const translations = {
       desc: 'Contact our experts for a free strategic consultation.',
       form: {
         name: 'Full Name',
+        firstName: 'First Name',
+        lastName: 'Last Name',
         email: 'Professional Email',
         project: 'Project Type',
         message: 'Your Message',
